@@ -2,10 +2,10 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101114">
-<title>Sobrepor — câmera de viagem</title><link rel="stylesheet" href="./style.css">
+<title>Sobrepor — câmera de viagem</title><link rel="stylesheet" href="./style.css?v=4">
 </head>
 <body><main class="app-shell">
-<header class="topbar"><div class="brand"><span class="brand-mark">◌</span><span>sobrepor</span></div><button id="flipBtn" class="camera-switch">Trocar câmera</button></header>
+<header class="topbar"><div class="brand"><span class="brand-mark">◌</span><span>sobrepor</span></div><button id="flipBtn" class="camera-icon-btn" aria-label="Trocar câmera" title="Trocar câmera"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7h-3l-2-2H9L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Z"/><circle cx="12" cy="13" r="3"/><path d="M4.5 4.5A9 9 0 0 1 19 6M19.5 19.5A9 9 0 0 1 5 18"/></svg></button></header>
 <section class="stage" id="stage"><video id="video" autoplay playsinline muted></video><div id="placeholder" class="placeholder"><div class="placeholder-icon">⌁</div><p>Ative a câmera para começar</p><button id="startBtn" class="primary-btn">Ativar câmera</button></div><img id="overlay" alt="Foto de referência"><div class="crosshair"><i></i><i></i></div><div class="stage-hint">alinhe com a foto de referência</div></section>
 <section class="controls"><label class="upload-btn" for="referenceInput">＋ Escolher foto de referência</label><input id="referenceInput" type="file" accept="image/*">
 <div class="slider-row"><span>formato</span><select id="format"><option value="9/16">9:16 Story</option><option value="3/4">3:4 Retrato</option><option value="1/1">1:1 Quadrado</option><option value="4/3">4:3 Paisagem</option><option value="16/9">16:9 Vídeo</option></select><span></span></div>
