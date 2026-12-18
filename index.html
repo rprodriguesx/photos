@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101114">
+<title>Sobrepor — câmera de viagem</title><link rel="stylesheet" href="./style.css">
+</head>
+<body><main class="app-shell">
+<header class="topbar"><div class="brand"><span class="brand-mark">◌</span><span>sobrepor</span></div><button id="flipBtn" class="icon-btn" aria-label="Trocar câmera">↻</button></header>
+<section class="stage" id="stage"><video id="video" autoplay playsinline muted></video><div id="placeholder" class="placeholder"><div class="placeholder-icon">⌁</div><p>Ative a câmera para começar</p><button id="startBtn" class="primary-btn">Ativar câmera</button></div><img id="overlay" alt="Foto de referência"><div class="crosshair"><i></i><i></i></div><div class="stage-hint">alinhe com a foto de referência</div></section>
+<section class="controls"><label class="upload-btn" for="referenceInput">＋ Escolher foto de referência</label><input id="referenceInput" type="file" accept="image/*">
+<div class="slider-row"><span>formato</span><select id="format"><option value="9/16">9:16 Story</option><option value="3/4">3:4 Retrato</option><option value="1/1">1:1 Quadrado</option><option value="4/3">4:3 Paisagem</option><option value="16/9">16:9 Vídeo</option></select><span></span></div>
+<div class="slider-row"><span>transparência</span><input id="opacity" type="range" min="0" max="100" value="48"><span id="opacityValue">48%</span></div>
+<div class="slider-row"><span>zoom</span><input id="zoom" type="range" min="100" max="180" value="100"><span id="zoomValue">1×</span></div>
+<div class="actions"><button id="resetBtn" class="secondary-btn">Recentrar</button><button id="captureBtn" class="capture-btn" aria-label="Tirar foto"><span></span></button><button id="saveBtn" class="secondary-btn">Galeria</button></div><p class="tip">Arraste a referência para ajustar o enquadramento</p></section></main><canvas id="canvas" hidden></canvas><script src="./app.js"></script></body></html>
